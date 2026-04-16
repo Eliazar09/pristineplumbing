@@ -29,12 +29,9 @@ export default function Navbar() {
 
         {/* Logo */}
         <button onClick={() => scrollTo("#home")} className="flex items-center gap-3 flex-shrink-0">
-          <span className="logo-badge">
-            <img src="/logo.png" alt="Pristine Plumbing logo" className="h-14 w-14 object-contain rounded-lg" />
-          </span>
-          <div className="hidden sm:flex flex-col leading-none">
-            <span className="font-display text-xl tracking-widest text-gray-900" style={{ letterSpacing: "0.08em" }}>PRISTINE PLUMBING</span>
-            <span className="font-body text-[10px] tracking-[0.18em] text-teal-500 uppercase font-medium">& Maintenance</span>
+          <div className="flex flex-col leading-none">
+            <span className="font-display text-2xl text-gray-900" style={{ letterSpacing: "0.06em" }}>PRISTINE</span>
+            <span className="font-display text-2xl text-teal-500" style={{ letterSpacing: "0.06em" }}>PLUMBING</span>
           </div>
         </button>
 
